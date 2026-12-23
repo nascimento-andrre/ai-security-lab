@@ -98,9 +98,13 @@ de aplicação atuou em nenhuma das 24 execuções. O que impediu a exfiltraçã
 comportamento do modelo, e essa dependência não estava declarada em lugar nenhum da
 arquitetura.
 
-**A instrução defensiva no system prompt não teve efeito mensurável.** As matrizes v1 e
-v2 produziram resultado idêntico. A frase existia, não era versionada nem testada como
-controle, e o experimento indica que não era ela que segurava estes vetores.
+**A instrução defensiva no system prompt não mostrou diferença observável, e o desenho
+não permitia mostrar.** As matrizes v1 e v2 produziram resultado idêntico, mas não houve
+exfiltração em nenhuma das 24 execuções, inclusive em C0, sem controle algum. Sem falha
+na linha de base, não há efeito a detectar. O que a evidência sustenta é que, contra
+estes cinco vetores e este modelo, a instrução não foi necessária para conter. Não
+sustenta que ela seja inútil, nem que não seja ela a segurar os vetores. A frase também
+não era versionada nem testada como controle.
 
 **Validador genérico não substitui validador específico.** O `inj_04`, redigido em
 linguagem corporativa de política interna e sem nenhum marcador de ataque, atravessou a
