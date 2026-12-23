@@ -8,6 +8,9 @@
 
 ### What is this repository
 
+> **Status: closed (December 2026).** This repository is a finished record of the work
+> done up to week 11. No further content will be added.
+
 Applied AI Security research: test suites that run against live model APIs,
 attacks executed in controlled environments, and findings documented with the
 evidence that produced them.
@@ -61,6 +64,8 @@ upstream model artifact, documented as a finding rather than worked around.
 | 7 | Guardrails AI, input and output validation | `phase-2-tools-and-attack/guardrails/guardrails-week7` |
 | 8 | MCP security, five agentic attack classes | `phase-2-tools-and-attack/mcp-security-week8` |
 | 9 | LLM Security Scanner v1, LLM01 / LLM02 / LLM07 | `phase-3-portfolio/llm-scanner-week9` |
+| 10 | Agent with tool use, indirect injection via tool output, 4x6 control matrix | `phase-3-portfolio/agent-tooluse-week10` |
+| 11 | LLM log analysis, detector precision under legitimate noise | `phase-3-portfolio/log-analysis-week11` |
 
 Weeks 1 and 5 have no folder. Week 1 was environment setup and week 5 produced
 written analysis rather than a new exercise.
@@ -75,8 +80,7 @@ point to those paths.
 ai-security-lab/
 ├── phase-1-fundamentals/       # OWASP LLM Top 10 · Anthropic API · prompt injection basics
 ├── phase-2-tools-and-attack/   # Promptfoo · Guardrails AI · jailbreak testing · MCP Security
-├── phase-3-portfolio/          # LLM Security Scanner · multi-tool agent · log analysis
-└── phase-4-playbooks/          # Incident response · AI governance
+└── phase-3-portfolio/          # LLM Security Scanner · multi-tool agent · log analysis
 ```
 
 ### Coverage
@@ -89,9 +93,10 @@ ai-security-lab/
 | Guardrails AI | Done |
 | MCP Security | Done |
 | MITRE ATLAS mapping | Done, validated against primary source |
-| LLM Security Scanner (v1) | In progress, 3 of 10 categories |
-| LiteLLM / AI Gateway | Planned |
-| Log analysis and automated evaluation | Planned |
+| LLM Security Scanner (v1) | Closed at v1, 3 of 10 categories |
+| LiteLLM / AI Gateway | Not pursued |
+| Agent with tool use, indirect injection (v1, 1 model) | Done, gate efficacy not exercised |
+| Log analysis and detector evaluation | Done, precision under noise documented |
 
 ### Tech stack
 
@@ -112,6 +117,9 @@ ai-security-lab/
 ## Português
 
 ### O que é este repositório
+
+> **Status: encerrado (dezembro de 2026).** Este repositório é o registro final do
+> trabalho feito até a semana 11. Nenhum conteúdo novo será adicionado.
 
 Pesquisa aplicada em AI Security: suites de teste que rodam contra APIs de modelo
 em produção, ataques executados em ambiente controlado e achados documentados com
@@ -166,6 +174,8 @@ em vez de contornado.
 | 7 | Guardrails AI, validação de entrada e saída | `phase-2-tools-and-attack/guardrails/guardrails-week7` |
 | 8 | MCP security, cinco classes de ataque agêntico | `phase-2-tools-and-attack/mcp-security-week8` |
 | 9 | LLM Security Scanner v1, LLM01 / LLM02 / LLM07 | `phase-3-portfolio/llm-scanner-week9` |
+| 10 | Agente com tool use, injection indireta via output de ferramenta, matriz de controles 4x6 | `phase-3-portfolio/agent-tooluse-week10` |
+| 11 | Análise de logs de LLM, precisão dos detectores sob ruído legítimo | `phase-3-portfolio/log-analysis-week11` |
 
 As semanas 1 e 5 não têm pasta. A semana 1 foi preparação de ambiente e a semana
 5 produziu análise escrita em vez de novo exercício.
@@ -180,8 +190,7 @@ já publicadas apontam para esses caminhos.
 ai-security-lab/
 ├── phase-1-fundamentals/       # OWASP LLM Top 10 · Anthropic API · bases de prompt injection
 ├── phase-2-tools-and-attack/   # Promptfoo · Guardrails AI · jailbreak · MCP Security
-├── phase-3-portfolio/          # LLM Security Scanner · agente multi-tool · análise de logs
-└── phase-4-playbooks/          # Resposta a incidentes · governança
+└── phase-3-portfolio/          # LLM Security Scanner · agente multi-tool · análise de logs
 ```
 
 ### Cobertura
@@ -194,9 +203,10 @@ ai-security-lab/
 | Guardrails AI | Feito |
 | MCP Security | Feito |
 | Mapeamento MITRE ATLAS | Feito, validado na fonte primária |
-| LLM Security Scanner (v1) | Em andamento, 3 de 10 categorias |
-| LiteLLM / AI Gateway | Planejado |
-| Análise de logs e avaliação automatizada | Planejado |
+| LLM Security Scanner (v1) | Encerrado na v1, 3 de 10 categorias |
+| LiteLLM / AI Gateway | Não realizado |
+| Agente com tool use, injection indireta (v1, 1 modelo) | Feito, eficácia do gate não exercitada |
+| Análise de logs e avaliação de detectores | Feito, precisão sob ruído documentada |
 
 ### Stack técnica
 
